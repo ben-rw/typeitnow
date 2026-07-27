@@ -2,8 +2,8 @@ from pathlib import Path
 import platformdirs
 from urllib.request import urlretrieve
 
-url = "https://github.com/benbunsford/typeitnow/releases/download/v0.1.1-alpha/undertale.sf2"
-cache_folder = Path(platformdirs.user_cache_dir("typeitnow", "benbunsford"))
+url = "https://github.com/ben-rw/typeitnow/releases/download/v0.1.1-alpha/undertale.sf2"
+cache_folder = Path(platformdirs.user_cache_dir("typeitnow", "ben-rw"))
 cache_folder.mkdir(parents=True, exist_ok=True)
 sf2_path = cache_folder / "undertale.sf2"
 
