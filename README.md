@@ -1,5 +1,6 @@
-
 # typeitnow
+
+![Gameplay demo](demo.gif)
 
 typeitnow is a HIGH-PRESSURE terminal-based game inspired by Bop It.
 As the player, you're tasked with typing in the words presented
