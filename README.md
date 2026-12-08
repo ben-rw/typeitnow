@@ -11,6 +11,14 @@ which is more similar to Bop It.
 That idea was more fun to implement, but less fun to play(to me).
 Maybe I'll add it back as an option. Hope you have fun! :)
 
+## How It Works
+
+- Audio: MIDI events are processed individually and played through FluidSynth, allowing playback tempo to increase without altering pitch.
+- Concurrency: Music playback runs on a separate thread, allowing MIDI events to be processed continuously while the main thread waits for keyboard input.
+- Difficulty scaling: Each correct answer increases playback speed by 0.75% and reduces the input time limit by 50 milliseconds, from 6 seconds at the start down to a floor of 1.5 seconds.
+- Asset management: The soundfont is downloaded on first launch and stored in an OS-specific cache directory, avoiding repeated downloads.
+- Distribution: Packaged using Hatch and distributed through PyPI. After installing, it can be launched with the `typeitnow` CLI command.
+
 ## OS
 
 typeitnow works on Linux and Windows. On Mac, there may be an SSL
