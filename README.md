@@ -17,6 +17,7 @@ Maybe I'll add it back as an option. Hope you have fun! :)
 - Audio: MIDI events are processed individually and played through FluidSynth, allowing playback tempo to increase without altering pitch.
 - Concurrency: Music playback runs on a separate thread, allowing MIDI events to be processed continuously while the main thread waits for keyboard input.
 - Difficulty scaling: Each correct answer increases playback speed by 0.75% and reduces the input time limit by 50 milliseconds, from 6 seconds at the start down to a floor of 1.5 seconds.
+- Word Selection: Separate short, medium, and long word lists come from [first20hours/google-10000-english](https://github.com/first20hours/google-10000-english). The list used in each game is determined by the difficulty chosen by the player. Individual words are chosen randomly from the corresponding list.
 - Asset management: The soundfont is downloaded on first launch and stored in an OS-specific cache directory, avoiding repeated downloads.
 - Distribution: Packaged using Hatch and distributed through PyPI. After installing, it can be launched with the `typeitnow` CLI command.
 
